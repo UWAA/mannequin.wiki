@@ -1,2 +1,3 @@
 * [Home](Home)
-* [About Mannequin](About Mannequin)
+* [Using Mannequin](Using Mannequin)
+* [Known Issues](Known Issues)

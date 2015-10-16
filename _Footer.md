@@ -1,1 +1,1 @@
-Custom Footer
+[http://www.uw.edu/brand](UW Brand Portal) | [http://www.uw.edu/alumni](UW Alumni Association) | [http://depts.washington.edu/uwadv](University Advancment Intranet)
