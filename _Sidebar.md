@@ -1,3 +1,2 @@
-* Test One
-* Test Two
-* Three
+* [Home](Home)
+* [About Mannequin](About Mannequin)
